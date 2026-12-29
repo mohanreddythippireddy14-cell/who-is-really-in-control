@@ -341,3 +341,7 @@ h1 em{color:var(--fire)}
  .start .primary{font-size:14px;padding-inline:14px}
  .start .read{font-size:14px}
 }
+
+.cogait-links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:18px 0 8px;padding-top:12px;border-top:1px solid #85899b55}
+.cogait-links a{display:inline-block;font:600 14px/1.5 system-ui,sans-serif;color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 0}
+.cogait-links a:hover{text-decoration-thickness:2px}

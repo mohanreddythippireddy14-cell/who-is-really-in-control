@@ -298,6 +298,7 @@ document.addEventListener('click',e=>{
   if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return
   if(menu.open&&!['motion','ambience'].includes(b.dataset.action))menu.close()
   if(b.tagName==='A'){
+    if(!b.matches('a[href^="#"]'))return
     e.preventDefault()
     if(b.matches('.start .primary'))narration.enable('human')
     if(b.matches('.start .read'))narration.disable()
